@@ -1,0 +1,10 @@
+{
+  "name": "Ops Surveillance Dashboard",
+  "short_name": "OpsSurveil",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080b10",
+  "theme_color": "#080b10",
+  "description": "Professional surveillance dashboard for live monitoring, motion tracking, and event review.",
+  "icons": []
+}

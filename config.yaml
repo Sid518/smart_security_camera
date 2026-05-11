@@ -1,0 +1,27 @@
+camera:
+  source: 0
+  width: 1280
+  height: 720
+  process_every_n_frames: 2
+
+recognition:
+  tolerance: 0.48
+  min_face_size: 50
+
+alerts:
+  unknown_alert_cooldown_seconds: 45
+  save_unknown_snapshots: true
+  question_text: "Who are you?"
+  known_greeting_template: "Greetings {name}"
+  max_unknown_snapshots_per_minute: 6
+
+display:
+  show_window: true
+  draw_boxes: true
+
+audio:
+  enabled: true
+  rate: 180
+
+logging:
+  file: logs/security_camera.log
